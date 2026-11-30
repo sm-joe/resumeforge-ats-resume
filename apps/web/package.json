@@ -11,7 +11,7 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@react-pdf/renderer": "^4.9.0",
+    "@react-pdf/renderer": "^4.9.2",
     "@resumeforge/resume-schema": "file:../../packages/resume-schema",
     "next": "^16.4.5",
     "react": "19.3.1",
