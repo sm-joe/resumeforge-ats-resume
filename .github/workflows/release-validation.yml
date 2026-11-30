@@ -275,7 +275,7 @@ jobs:
 
       - name: Install Cosign
         if: ${{ inputs.publish }}
-        uses: sigstore/cosign-installer@v4.0.0
+        uses: sigstore/cosign-installer@v4.1.4
 
       - name: Sign Release Image Digests With OIDC
         if: ${{ inputs.publish }}
