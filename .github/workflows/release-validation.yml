@@ -211,7 +211,7 @@ jobs:
         run: docker compose -f deploy/compose/compose.yaml down --remove-orphans
 
       - name: Generate API SPDX SBOM
-        uses: anchore/sbom-action@v0.24.3
+        uses: anchore/sbom-action@v0.24.4
         with:
           image: resumeforge-api:release-audit
           format: spdx-json
@@ -220,7 +220,7 @@ jobs:
           upload-release-assets: "false"
 
       - name: Generate Web SPDX SBOM
-        uses: anchore/sbom-action@v0.24.3
+        uses: anchore/sbom-action@v0.24.4
         with:
           image: resumeforge-web:release-audit
           format: spdx-json
